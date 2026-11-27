@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="./assets/header.gif" width="100%" alt="Tuğba Musaak — Software Developer, animated night-sky banner" />
+<img src="./assets/header.svg" width="100%" alt="Tuğba Musaak — Software Developer, animated night-sky banner" />
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1200&color=88DDEB&center=true&vCenter=true&width=750&lines=Building+software+with+.NET+and+TypeScript;Curious+about+application+security;Exploring+AI-powered+product+ideas;Always+learning%2C+always+building" alt="Animated introduction" />
+<img src="./assets/typing.svg" alt="Animated introduction" />
 
 <br />
 
-<img src="./assets/cat-coding.gif" width="280" alt="A little animated cat coding on a laptop" />
+<img src="./assets/cat-coding.svg" width="280" alt="A little animated cat coding on a laptop" />
 
 </div>
 
@@ -16,7 +16,7 @@
 
 Hi, I'm **Tuğba**, a software developer with around **4 years of professional experience**. I've worked on CRM/ERP systems and fintech projects, primarily building APIs and backend services.
 
-I care about thoughtful architecture, maintainable code, and making complicated workflows easier to work with. Lately, I've also been learning more about **application security** and exploring ideas for **AI-powered products**.
+I care about thoughtful architecture, maintainable code, and making complicated workflows easier to work with. Lately, I've also been learning more about **application security** and exploring ideas for **AI-powered products**. I like thinking about how APIs can be broken, so I can build them safer.
 
 ### Technologies I use
 
@@ -30,6 +30,8 @@ I care about thoughtful architecture, maintainable code, and making complicated 
 <img src="https://img.shields.io/badge/Microservices-201D39?style=for-the-badge&logo=docker&logoColor=88DDEB" alt="Microservices" />
 <img src="https://img.shields.io/badge/Kafka-201D39?style=for-the-badge&logo=apachekafka&logoColor=88DDEB" alt="Kafka" />
 <img src="https://img.shields.io/badge/RabbitMQ-201D39?style=for-the-badge&logo=rabbitmq&logoColor=88DDEB" alt="RabbitMQ" />
+<img src="https://img.shields.io/badge/OWASP-201D39?style=for-the-badge&logo=owasp&logoColor=88DDEB" alt="OWASP" />
+<img src="https://img.shields.io/badge/Burp%20Suite-201D39?style=for-the-badge&logo=burpsuite&logoColor=88DDEB" alt="Burp Suite" />
 
 </div>
 
@@ -49,6 +51,6 @@ I care about thoughtful architecture, maintainable code, and making complicated 
 
 <br /><br />
 
-<img src="./assets/footer.gif" width="100%" alt="Animated glowing footer with flowing lines and stars" />
+<img src="./assets/footer.svg" width="100%" alt="Animated glowing footer with flowing lines and stars" />
 
 </div>

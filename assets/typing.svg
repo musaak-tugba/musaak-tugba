@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 50" width="750" height="50" role="img" aria-label="Building software with .NET and TypeScript; Curious about application security; Exploring AI-powered product ideas; Always learning, always building">
+<style>*{transform-box:fill-box}
+.t{font-family:"Fira Code",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:18px;fill:#88DDEB}
+.m{transform-origin:0 50%;transform:scaleX(0);animation:19.2s infinite}
+.m0{animation-name:k0}
+@keyframes k0{0.000%{transform:scaleX(0);animation-timing-function:steps(42,end)}11.458%{transform:scaleX(1)}19.792%{transform:scaleX(1);animation-timing-function:steps(14,end)}23.438%,100%{transform:scaleX(0)}}
+.m1{animation-name:k1}
+@keyframes k1{0%{transform:scaleX(0)}25.000%{transform:scaleX(0);animation-timing-function:steps(34,end)}36.458%{transform:scaleX(1)}44.792%{transform:scaleX(1);animation-timing-function:steps(11,end)}48.437%,100%{transform:scaleX(0)}}
+.m2{animation-name:k2}
+@keyframes k2{0%{transform:scaleX(0)}50.000%{transform:scaleX(0);animation-timing-function:steps(34,end)}61.458%{transform:scaleX(1)}69.792%{transform:scaleX(1);animation-timing-function:steps(11,end)}73.438%,100%{transform:scaleX(0)}}
+.m3{animation-name:k3}
+@keyframes k3{0%{transform:scaleX(0)}75.000%{transform:scaleX(0);animation-timing-function:steps(32,end)}86.458%{transform:scaleX(1)}94.792%{transform:scaleX(1);animation-timing-function:steps(10,end)}98.437%,100%{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){.m{animation:none}.m0{transform:none}}</style>
+<clipPath id="c0"><rect class="m m0" x="148.2" y="0" width="455.6" height="50"/></clipPath>
+<text class="t" x="149.2" y="31" textLength="453.6" lengthAdjust="spacingAndGlyphs" clip-path="url(#c0)">Building software with .NET and TypeScript</text>
+<clipPath id="c1"><rect class="m m1" x="191.4" y="0" width="369.2" height="50"/></clipPath>
+<text class="t" x="192.4" y="31" textLength="367.2" lengthAdjust="spacingAndGlyphs" clip-path="url(#c1)">Curious about application security</text>
+<clipPath id="c2"><rect class="m m2" x="191.4" y="0" width="369.2" height="50"/></clipPath>
+<text class="t" x="192.4" y="31" textLength="367.2" lengthAdjust="spacingAndGlyphs" clip-path="url(#c2)">Exploring AI-powered product ideas</text>
+<clipPath id="c3"><rect class="m m3" x="202.2" y="0" width="347.6" height="50"/></clipPath>
+<text class="t" x="203.2" y="31" textLength="345.6" lengthAdjust="spacingAndGlyphs" clip-path="url(#c3)">Always learning, always building</text>
+</svg>

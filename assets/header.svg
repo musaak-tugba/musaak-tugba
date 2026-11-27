@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 225" width="960" height="225" role="img" aria-label="Tuğba Musaak — Software Developer, animated night-sky banner">
+  <style>
+    * { transform-box: fill-box; }
+    .tw { transform-origin: center; animation: tw 3s ease-in-out infinite; }
+    .d1 { animation-delay: -.5s; } .d2 { animation-delay: -1s; } .d3 { animation-delay: -1.5s; }
+    .d4 { animation-delay: -2s; } .d5 { animation-delay: -2.5s; }
+    .dust { animation: fade 4s ease-in-out infinite; }
+    .ring { transform-origin: center; animation: ring 6s ease-in-out infinite; }
+    .r2 { animation-delay: -1s; } .r3 { animation-delay: -2s; } .r4 { animation-delay: -3s; } .r5 { animation-delay: -4s; }
+    .glow { transform-origin: center; animation: breathe 6s ease-in-out infinite; }
+    .hello { animation: fade 2.4s ease-in-out infinite; }
+    .bar { animation: shine 4s ease-in-out infinite; }
+    @keyframes tw { 0%,100% { opacity: .25; transform: scale(.55) rotate(0deg); } 50% { opacity: 1; transform: scale(1.1) rotate(45deg); } }
+    @keyframes fade { 0%,100% { opacity: .25; } 50% { opacity: .9; } }
+    @keyframes ring { 0%,100% { opacity: .18; } 50% { opacity: .45; } }
+    @keyframes breathe { 0%,100% { opacity: .55; transform: scale(1); } 50% { opacity: .85; transform: scale(1.06); } }
+    @keyframes shine { 0%,100% { opacity: .6; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#13132e"/>
+      <stop offset=".3" stop-color="#33225e"/>
+      <stop offset=".5" stop-color="#432b77"/>
+      <stop offset=".72" stop-color="#243e6b"/>
+      <stop offset="1" stop-color="#11536b"/>
+    </linearGradient>
+    <radialGradient id="teal" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(860 105) scale(230 190)">
+      <stop offset="0" stop-color="#1a7088" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#1a7088" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(470 190) scale(320 160)">
+      <stop offset="0" stop-color="#5a33a0" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#5a33a0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0" stop-color="#8b7ff0" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#5ee6dc"/>
+      <stop offset="1" stop-color="#8b7ff0" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="960" height="225" rx="26"/></clipPath>
+    <path id="star" d="M0-10V10M-10 0H10M-3.5-3.5L3.5 3.5M-3.5 3.5L3.5-3.5" stroke="#e8e4ff" stroke-width="1" stroke-linecap="round"/>
+    <path id="plus" d="M0-5V5M-5 0H5" stroke="#9fb6e8" stroke-width="1" stroke-linecap="round"/>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="960" height="225" fill="url(#bg)"/>
+    <ellipse class="glow" cx="470" cy="190" rx="320" ry="160" fill="url(#violet)"/>
+    <ellipse class="glow" cx="860" cy="105" rx="230" ry="190" fill="url(#teal)"/>
+
+    <!-- rings (right) -->
+    <g fill="none" stroke="#5fc6d8" stroke-width="1.2">
+      <circle class="ring"    cx="880" cy="110" r="150"/>
+      <circle class="ring r2" cx="880" cy="110" r="175"/>
+      <circle class="ring r3" cx="880" cy="110" r="200"/>
+      <circle class="ring r4" cx="880" cy="110" r="222"/>
+      <circle class="ring r5" cx="880" cy="110" r="245"/>
+    </g>
+
+    <!-- arcs (left) -->
+    <g fill="none" stroke="#6a5fb0" stroke-width="1.2" opacity=".55">
+      <path d="M30 70 Q190 95 230 215"/>
+      <path d="M30 100 Q140 120 165 225"/>
+    </g>
+
+    <!-- hello world -->
+    <path d="M52 53 H78" stroke="#b9b3d9" stroke-width="1.5"/>
+    <circle class="hello" cx="87" cy="53" r="2.6" fill="#b9b3d9"/>
+    <text x="103" y="56" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#c4bfe4">HELLO, WORLD</text>
+
+    <!-- title -->
+    <text x="480" y="135" text-anchor="middle" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-weight="700" font-size="62" letter-spacing="-1" fill="#f6f4ff">Tuğba Musaak</text>
+    <rect class="bar" x="405" y="168" width="150" height="2" fill="url(#line)"/>
+    <text x="480" y="195" text-anchor="middle" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="4.2" fill="#c4bfe4">SOFTWARE DEVELOPER</text>
+
+    <!-- stars -->
+    <g transform="translate(108 155)"><use href="#star" class="tw"/></g>
+    <g transform="translate(845 46)"><use href="#star" class="tw d2"/></g>
+    <g transform="translate(748 184)"><use href="#star" class="tw d3"/></g>
+    <g transform="translate(877 174)"><use href="#star" class="tw d4"/></g>
+    <g transform="translate(485 27)"><use href="#plus" class="tw d1"/></g>
+    <g transform="translate(600 25)"><use href="#plus" class="tw d5"/></g>
+    <g transform="translate(884 188)"><use href="#plus" class="tw d1"/></g>
+    <g transform="translate(750 410)"><use href="#plus" class="tw d2"/></g>
+    <g fill="#d8d3f5">
+      <circle class="dust"    cx="161" cy="82"  r="1.2"/>
+      <circle class="dust d2" cx="150" cy="157" r="1.2"/>
+      <circle class="dust d3" cx="241" cy="186" r="1.2"/>
+      <circle class="dust d4" cx="190" cy="115" r="1"/>
+      <circle class="dust d1" cx="212" cy="196" r="1"/>
+      <circle class="dust d5" cx="862" cy="38"  r="1.2"/>
+      <circle class="dust d3" cx="725" cy="150" r="1"/>
+      <circle class="dust d2" cx="565" cy="65"  r="1"/>
+      <circle class="dust d4" cx="330" cy="40"  r="1"/>
+    </g>
+  </g>
+</svg>

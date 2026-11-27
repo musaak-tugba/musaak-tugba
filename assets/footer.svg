@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 120" width="960" height="120" role="img" aria-label="Animated glowing footer with flowing lines and stars">
+  <style>
+    * { transform-box: fill-box; }
+    .w1 { animation: flow 9s linear infinite; }
+    .w2 { animation: flow 12s linear infinite reverse; }
+    .w3 { animation: flow 15s linear infinite; }
+    .tw { transform-origin: center; animation: tw 2.6s ease-in-out infinite; }
+    .d1 { animation-delay: -.6s; } .d2 { animation-delay: -1.2s; } .d3 { animation-delay: -1.8s; } .d4 { animation-delay: -2.2s; }
+    @keyframes flow { from { transform: translateX(0); } to { transform: translateX(-960px); } }
+    @keyframes tw { 0%,100% { opacity: .35; transform: scale(.6); } 50% { opacity: 1; transform: scale(1.15); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop offset="0" stop-color="#181530"/>
+      <stop offset=".5" stop-color="#1e2a4a"/>
+      <stop offset="1" stop-color="#193a52"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="960" height="120" rx="20"/></clipPath>
+    <path id="star" d="M0-7V7M-7 0H7M-3-3L3 3M-3 3L3-3" stroke="#7fe8e0" stroke-width="1.1" stroke-linecap="round"/>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="960" height="120" fill="url(#bg)"/>
+    <g fill="none" stroke-width="1.5" stroke-linecap="round">
+      <path class="w1" stroke="#8b7ff0" d="M0 82 Q240 62 480 82 T960 82 T1440 82 T1920 82"/>
+      <path class="w2" stroke="#5ee6dc" d="M0 96 Q240 80 480 96 T960 96 T1440 96 T1920 96"/>
+      <path class="w3" stroke="#c08bf0" d="M0 104 Q240 120 480 104 T960 104 T1440 104 T1920 104"/>
+    </g>
+    <text x="480" y="59" text-anchor="middle" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#c9c6e6">Stay curious. Keep building.</text>
+    <g transform="translate(99 53)"><use href="#star" class="tw"/></g>
+    <g transform="translate(180 77)"><use href="#star" class="tw d2"/></g>
+    <g transform="translate(741 81)"><use href="#star" class="tw d1"/></g>
+    <g transform="translate(820 49)"><use href="#star" class="tw d3"/></g>
+    <g transform="translate(889 83)"><use href="#star" class="tw d4"/></g>
+  </g>
+</svg>
